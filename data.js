@@ -1,6 +1,6 @@
 'use strict';
 // Murch dashboard data - update THIS file for daily changes
-// CACHE BUSTER 20261207c - anemometer resolved Fri Dec 4 (closed); MC all four circuits; PIS accepted Dec 3
+// CACHE BUSTER 20261207d - Area D harnesses installed and functional (Jose, Dec 7); anemometer closed; MC all four; PIS accepted Dec 3
 // + Sep 8 control cuts (workbook re-cut, MV termination control, SE tracker, EHS headcount); Juan de la Chica's Sep 8 end-of-project plan added as planTracker (Jose, Sep 8)
 // Note: assetVersion, assetBase, asset(), and assetFallback() are defined in index.html\u2019s inline script
 // Duplicate declarations have been removed to fix SyntaxError: Identifier 'assetVersion' has already been declared
@@ -5009,7 +5009,7 @@ window.MURCH_DATA = {
     {
       "headline": "CONTROLLING: GameChange close-out dispute (pending payment) — not attending tracker-commissioning calls",
       "title": "COD controlling constraint — Dec 7, 2026.",
-      "note": "<strong>The main restriction to COD is the close-out dispute with the tracker supplier, linked to the pending payment: the supplier is not attending the tracker-commissioning calls.</strong> Trackers are not in tracking mode; the node-controller scan needs the supplier to enable its app, and the fibre converters for MCU 13 are supplier scope. COD needs 100% output and as-builts: all inverters are energized and communicating; the 20 two-string harnesses in Area D remain; substation as-built package sent for review Dec 3, PV as-builts undated. The Owner has also been asked by the supplier to pay it directly — commercial position held by management.",
+      "note": "<strong>The main restriction to COD is the close-out dispute with the tracker supplier, linked to the pending payment: the supplier is not attending the tracker-commissioning calls.</strong> Trackers are not in tracking mode; the node-controller scan needs the supplier to enable its app, and the fibre converters for MCU 13 are supplier scope. COD needs 100% output and as-builts: all inverters are energized and communicating; the Area D harnesses are installed and functional (Dec 7); substation as-built package sent for review Dec 3, PV as-builts undated. The Owner has also been asked by the supplier to pay it directly — commercial position held by management.",
       "level": "critical",
       "owner": "Management + Commissioning"
     },
