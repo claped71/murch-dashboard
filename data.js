@@ -1,6 +1,6 @@
 'use strict';
 // Murch dashboard data - update THIS file for daily changes
-// CACHE BUSTER 20261207d - Area D harnesses installed and functional (Jose, Dec 7); anemometer closed; MC all four; PIS accepted Dec 3
+// CACHE BUSTER 20261207e - polarity & continuity complete 419/419 (Jose ruling Dec 7); Area D harnesses functional; MC all four; PIS accepted Dec 3
 // + Sep 8 control cuts (workbook re-cut, MV termination control, SE tracker, EHS headcount); Juan de la Chica's Sep 8 end-of-project plan added as planTracker (Jose, Sep 8)
 // Note: assetVersion, assetBase, asset(), and assetFallback() are defined in index.html\u2019s inline script
 // Duplicate declarations have been removed to fix SyntaxError: Identifier 'assetVersion' has already been declared
@@ -14,9 +14,9 @@ window.MURCH_DATA = {
       {
         "t": "Polarity & continuity (Vdc)",
         "scope": 419,
-        "done": 406,
-        "open": 13,
-        "pct": 96.9,
+        "done": 419,
+        "open": 0,
+        "pct": 100,
         "unit": "LBD"
       },
       {
@@ -118,16 +118,16 @@ window.MURCH_DATA = {
       {
         "c": "12A",
         "scope": 110,
-        "done": 109,
-        "open": 1,
-        "pct": 99.09
+        "done": 110,
+        "open": 0,
+        "pct": 100
       },
       {
         "c": "12B",
         "scope": 107,
-        "done": 95,
-        "open": 12,
-        "pct": 88.79
+        "done": 107,
+        "open": 0,
+        "pct": 100
       }
     ],
     "byZone": [
@@ -159,12 +159,12 @@ window.MURCH_DATA = {
       {
         "z": "G",
         "scope": 35,
-        "done": 34
+        "done": 35
       },
       {
         "z": "D",
         "scope": 18,
-        "done": 6
+        "done": 18
       }
     ],
     "circuitMatrix": [
@@ -192,7 +192,7 @@ window.MURCH_DATA = {
       },
       {
         "c": "12A",
-        "vdc": "109/110",
+        "vdc": "110/110",
         "iv": "57/110 samples",
         "ground": "6/6",
         "cont": "6/6",
@@ -203,7 +203,7 @@ window.MURCH_DATA = {
       },
       {
         "c": "12B",
-        "vdc": "95/107",
+        "vdc": "107/107",
         "iv": "0/107 samples",
         "ground": "3/6",
         "cont": "1/6",
@@ -213,12 +213,12 @@ window.MURCH_DATA = {
         "scada": "6/6"
       }
     ],
-    "trend": "<strong>Nov 23 cut: Vdc 400 → 406 of 419 (zone D 0 → 6 of 18, all on 12B).</strong> IV holds 316 of 479; grounding 20/23, continuity 18/23, precommissioning 20/23, MCU 12/13 unchanged. PRIOR — <strong>Nov 12 cut: IV 256 → 316 of 479; OTDR 3 → 4 of 4; grounding resistance 18 → 20 of 23.</strong> Vdc holds 400 of 419 (zone D 0 of 18); grounding continuity 18 of 23; precommissioning 20 of 23; MCU 12 of 13. PRIOR: Vdc Oct 20 277 → Oct 26 341 → Oct 30 381 → Nov 4 400; VLF 4 of 4 since Nov 4.",
+    "trend": "<strong>Dec 7 — POLARITY AND CONTINUITY COMPLETE, 419 of 419 (Construction ruling: no polarity test pending; the TVANT Nov 23 cut still reads 406 — record filing lags).</strong> <strong>Nov 23 cut: Vdc 400 → 406 of 419 (zone D 0 → 6 of 18, all on 12B).</strong> IV holds 316 of 479; grounding 20/23, continuity 18/23, precommissioning 20/23, MCU 12/13 unchanged. PRIOR — <strong>Nov 12 cut: IV 256 → 316 of 479; OTDR 3 → 4 of 4; grounding resistance 18 → 20 of 23.</strong> Vdc holds 400 of 419 (zone D 0 of 18); grounding continuity 18 of 23; precommissioning 20 of 23; MCU 12 of 13. PRIOR: Vdc Oct 20 277 → Oct 26 341 → Oct 30 381 → Nov 4 400; VLF 4 of 4 since Nov 4.",
     "ivNote": "<strong>IV sampling 316 of 479 string samples (Nov 12), up from 256 on Nov 11 — all 316 measurements VALIDATED, none pending.</strong> TVANT re-based 11A from 165 to 152 samples and it now reads 149 of 152, which answers the Nov 4 question (11A had dropped to 103/165). By circuit: 11A 149/152, 11B 110/110, 12A 57/110, 12B 0/107.",
     "vlfNote": "<strong>VLF reads 100% on all four circuits (Nov 4).</strong> 12A, which read 0% on Oct 30, has closed, and 11B has moved from 60% to 100%.",
     "concentration": "12B carries 18 of the 19 open Vdc records (all zone D, 0 of 18), 3 of the 3 open grounding-resistance records, 5 of the 5 open continuity records and 3 of the 3 open precommissioning inspections. OTDR is now closed on all four circuits. 11A and 11B are closed on everything except IV (11A three samples short).",
     "otdrCaveat": "<strong>OTDR reads 4 of 4 complete (Nov 12) — documentary coverage, not acceptance.</strong> The October 11A fibre result that returned unacceptable values is taken as closed by the 11A MC grant; no re-test record has been seen.",
-    "headline": "Vdc 406 of 419, IV 316 of 479 (Nov 23 cut); OTDR and VLF 4 of 4 — what is open is 12B"
+    "headline": "Polarity complete 419 of 419; IV 316 of 479; OTDR and VLF 4 of 4"
   },
  "selfPerform": {
   "asOf": "Executed through Oct 12, 2026 — the GreenSol crew log, re-read from SharePoint on Oct 21",
@@ -275,7 +275,7 @@ window.MURCH_DATA = {
  },
  control: {
     "asOfShort": "Dec 7 — MC all 4 circuits · PIS accepted Dec 3 · all inverters energized",
-    "asOf": "<strong>Dec 7 — MC granted on all four circuits; the Owner accepted PIS (certificate dated Dec 3, 2026).</strong> All inverters energized Nov 24 (the last held for heaters in its DC cabinets); the last two brought into communication Dec 1. TVANT Nov 23 cut: Vdc 406 of 419, IV 316 of 479, grounding 20/23, precommissioning 20/23. NO DAILY PRODUCTION REPORT SINCE OCT 29 — cable 257,764 lf (95.56%) and project figures held. Anemometer for PJM resolved Fri Dec 4. Open with the Owner: steel inverter platforms vs earth pads, SWPPP closure, capacity / availability test procedure, as-builts. Punch list held at the Nov 18 register",
+    "asOf": "<strong>Dec 7 — MC granted on all four circuits; the Owner accepted PIS (certificate dated Dec 3, 2026).</strong> All inverters energized Nov 24 (the last held for heaters in its DC cabinets); the last two brought into communication Dec 1. Polarity and continuity COMPLETE 419 of 419 (TVANT Nov 23 reads 406, records lag); TVANT Nov 23: IV 316 of 479, grounding 20/23, precommissioning 20/23. NO DAILY PRODUCTION REPORT SINCE OCT 29 — cable 257,764 lf (95.56%) and project figures held. Anemometer for PJM resolved Fri Dec 4. Open with the Owner: steel inverter platforms vs earth pads, SWPPP closure, capacity / availability test procedure, as-builts. Punch list held at the Nov 18 register",
     "asOfISO": "2026-12-07",
     "piles": {
       "installed": 31352,
@@ -4513,7 +4513,7 @@ window.MURCH_DATA = {
   },
  // ---- COMMISSIONING (added Oct 3, 2026 at Jose's request) — substation test window, PV field commissioning plan, resources, milestones.
  commissioning: {
-    "asOf": "Dec 7 — PIS accepted (Dec 3) · all inverters energized · Vdc 406/419 · IV 316/479",
+    "asOf": "Dec 7 — PIS accepted (Dec 3) · all inverters energized · polarity 419/419 · IV 316/479",
     "set": {
       "tests": 74,
       "passed": 74,
@@ -5063,7 +5063,7 @@ window.MURCH_DATA = {
       "owner": "Contracts + Finance"
     },
     {
-      "headline": "12B holds every open test: 18 Vdc in zone D, 3 groundings, 5 continuity, 3 precommissioning",
+      "headline": "Open test records sit on 12B: 3 grounding resistance, 5 continuity, 3 precommissioning — polarity complete",
       "title": "PV field tests, TVANT portal cut Nov 12, 2026.",
       "note": "<strong>Vdc 400 of 419 — 18 of the 19 open records are 12B zone D, still 0 of 18.</strong> Grounding resistance 18 → 20 of 23 and OTDR 3 → 4 of 4 on the Nov 12 cut; continuity holds at 18 of 23 (12B 1 of 6); precommissioning 20 of 23, the three open all on 12B.",
       "level": "high",
