@@ -1,6 +1,6 @@
 'use strict';
 // Murch dashboard data - update THIS file for daily changes
-// CACHE BUSTER 20261207b - MC granted on all four circuits (12A + 12B confirmed Dec 7); PIS accepted Dec 3; COD / SC keep the original forecast dates
+// CACHE BUSTER 20261207c - anemometer resolved Fri Dec 4 (closed); MC all four circuits; PIS accepted Dec 3
 // + Sep 8 control cuts (workbook re-cut, MV termination control, SE tracker, EHS headcount); Juan de la Chica's Sep 8 end-of-project plan added as planTracker (Jose, Sep 8)
 // Note: assetVersion, assetBase, asset(), and assetFallback() are defined in index.html\u2019s inline script
 // Duplicate declarations have been removed to fix SyntaxError: Identifier 'assetVersion' has already been declared
@@ -275,7 +275,7 @@ window.MURCH_DATA = {
  },
  control: {
     "asOfShort": "Dec 7 — MC all 4 circuits · PIS accepted Dec 3 · all inverters energized",
-    "asOf": "<strong>Dec 7 — MC granted on all four circuits; the Owner accepted PIS (certificate dated Dec 3, 2026).</strong> All inverters energized Nov 24 (the last held for heaters in its DC cabinets); the last two brought into communication Dec 1. TVANT Nov 23 cut: Vdc 406 of 419, IV 316 of 479, grounding 20/23, precommissioning 20/23. NO DAILY PRODUCTION REPORT SINCE OCT 29 — cable 257,764 lf (95.56%) and project figures held. Open with the Owner: anemometer (PJM closes the substation Dec 8 without it), steel inverter platforms vs earth pads, SWPPP closure, capacity / availability test procedure, as-builts. Punch list held at the Nov 18 register",
+    "asOf": "<strong>Dec 7 — MC granted on all four circuits; the Owner accepted PIS (certificate dated Dec 3, 2026).</strong> All inverters energized Nov 24 (the last held for heaters in its DC cabinets); the last two brought into communication Dec 1. TVANT Nov 23 cut: Vdc 406 of 419, IV 316 of 479, grounding 20/23, precommissioning 20/23. NO DAILY PRODUCTION REPORT SINCE OCT 29 — cable 257,764 lf (95.56%) and project figures held. Anemometer for PJM resolved Fri Dec 4. Open with the Owner: steel inverter platforms vs earth pads, SWPPP closure, capacity / availability test procedure, as-builts. Punch list held at the Nov 18 register",
     "asOfISO": "2026-12-07",
     "piles": {
       "installed": 31352,
@@ -5012,13 +5012,6 @@ window.MURCH_DATA = {
       "note": "<strong>The main restriction to COD is the close-out dispute with the tracker supplier, linked to the pending payment: the supplier is not attending the tracker-commissioning calls.</strong> Trackers are not in tracking mode; the node-controller scan needs the supplier to enable its app, and the fibre converters for MCU 13 are supplier scope. COD needs 100% output and as-builts: all inverters are energized and communicating; the 20 two-string harnesses in Area D remain; substation as-built package sent for review Dec 3, PV as-builts undated. The Owner has also been asked by the supplier to pay it directly — commercial position held by management.",
       "level": "critical",
       "owner": "Management + Commissioning"
-    },
-    {
-      "headline": "Anemometer: PJM closes the substation Dec 8 without it — provisional unit sourced, contract units 3 weeks out",
-      "title": "Wind measurement for PJM — Dec 7, 2026.",
-      "note": "The Owner calls this the top item. A provisional unit was sourced to meet the PJM requirement while the SCADA supplier procures the contractual units (3-week lead time, inside the SCADA supply scope). <strong>Confirm the provisional unit is installed and reporting before Dec 8.</strong>",
-      "level": "critical",
-      "owner": "Commissioning + SCADA"
     },
     {
       "headline": "Inverter platforms: Owner wants the steel platforms — earth pads seen as provisional and not compacted",
