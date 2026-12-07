@@ -1,4 +1,0 @@
-Dec 7: Owner open items section (call 1:00 PM ET) + PIS accepted hero
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_014kc42QszFJ8iXSpNn5irBs
