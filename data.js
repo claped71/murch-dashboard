@@ -1,12 +1,12 @@
 'use strict';
 // Murch dashboard data - update THIS file for daily changes
-// CACHE BUSTER 20261118b - 12A + 12B final electrical inspection (LTE26-047) set for Thu Nov 19 (Director of Construction); trunk overrun, LV DC tracker scope and 12B LV terminations held pending project-team confirmation. PRIOR 20261118a - DAILY SWEEP Nov 18: punch list re-saved Nov 18 (62 closed / 15 pending / 7 review / 61 open; Owner 3 closed); load test Nov 24 needs export (new critical risk); tracker tracking mode undated; landowner fence claim; utility fibre conduit not built; As-Built schedule still owed. TVANT (Nov 12), EHS (Oct 31), SE tracker (Nov 16) and LV DC tracker (Nov 17, same figures) unchanged. No production since Oct 29. PRIOR 20261116b - 250K-hour safety celebration banner (English) added to photos and shown in the safety section. PRIOR 20261116a - PUNCH LIST from the CM update (Teams, Nov 16) of the Nov 13 register: 145 items, EPC status 60 closed / 15 pending closure / 8 under review / 62 open; Owner column 3 closed. TVANT GEO cut Nov 12: IV 316 of 479 (re-based from 492; 11A 149/152), all validated; OTDR 4/4; grounding resistance 20/23. SET backfeed Nov 19; ICCP/PJM test escalation; environmental permit HQQ received; remediation follow-up owed. LV DC tracker Nov 16 (99.8% cable, 838/838 inverter lugs on its own scope) flagged, not re-based. No production since Oct 29. PRIOR 20261111c - hero summary and status line switched to English (Director of Construction, Nov 11). PRIOR 20261111b - DAILY SWEEP Nov 11. (1) PERMIT NUMBERS CORRECTED: LTE26-046 = 11A + 11B (licensed contractor of record for that scope, issued and sent to the Owner Oct 29) - this is the permit whose final electrical inspection PASSED Nov 11 (township approval tag). LTE26-047 = 12A + 12B (the second electrical contractor's scope, sent to the Owner Nov 6) - final inspection not yet booked. The 20261111a cut had the two numbers swapped. (2) LIENS: Dig IT recorded release of claim of lien (dated Nov 10) sent to the Owner Nov 11 - CLOSED; All State Crane - payment evidence sent to the Owner Nov 4, release from the claimant still awaited. (3) TVANT GEO cut Nov 11: IV 195 -> 256 of 492 samples (302 measurements, 241 validated, 61 pending review), 11B 109/110, 12A opens at 44/110, 12B 0; inverter precommissioning now counted per inverter 20 of 23 (12B 3 of 6); MCU 9 -> 12 of 13; Vdc 400/419, grounding 18/23, OTDR 3/4 unchanged. (4) SAFETY on the GreenSol EHS dashboard (revised totals Nov 10, through Oct 31): 250,323 h to date, 303 days without recordable, TRIR 0.00, DART 0.00 - published as the safety basis; the week-45 weekly figure 250,421 at Nov 6 is flagged as a divergence. (5) No daily production report since Oct 29 - quantities hold. LV DC tracker re-cut Nov 11 (16 LBD boxes, 11,395 ft, no daily log) not added. PRIOR 20261111a - ELECTRICAL FINAL INSPECTION PASSED Wed Nov 11: Michigan Code Inspections approval tag (electrical, final) for permit LTE26-047 - the 11A and 11B scope (11 inverters); inverters and distribution boxes reviewed on site. No production quantity moved. Risk card re-written and moved down the register; submittal closed. PRIOR 20261110c - CLOSE-OUT LAYOUT (Director of Construction, Nov 10): the page now carries milestones and MC, commissioning, PV tests, quality remediation, punch list, submittals, risks and safety only; production-era sections are retired from view and their data blocks remain. NEW BLOCKS deflection (QA control Oct 29: 513 affected, 442 repaired, 256 approved, 257 open) and punchList (register Oct 29: 145 items, 143 open). GATE TOTAL RESTATED 96.92 -> 99.72 (Director of Construction, Nov 10): stale gate inputs corrected - inverter stations 0 -> 100 (MV inverter-side terminations 114/114), substation 96 -> 100, civil 98 -> 100; electrical gate 79.4 -> 98.0; weights unchanged; earned total stays 98.84. NO DAILY PRODUCTION REPORT SINCE Oct 29: every production quantity HOLDS (cable 257,764 lf, 95.56%; project 98.84%). (1) MECHANICAL COMPLETION GRANTED for circuits 11A and 11B; 12A package submitted Nov 3; 12B is the last circuit open (stations 8 and 10 pending on the Nov 6 weekly). (2) Township electrical permit LTE26-047 issued Nov 5; final inspection of 11A and 11B Wed Nov 11. (3) TVANT portal MOVED to the GEO address, cut Nov 4: Vdc 381 -> 400 of 419, VLF 2.6 -> 4 of 4, OTDR 2 -> 3 of 4, inverter fibre loop 17 -> 23 of 23; grounding holds 18 of 23; IV sample RE-BASED by TVANT from 752 to 492 samples, 195 counted (241 measurements validated) - 11A reads lower than on Oct 30, flagged. (4) SE tracker Nov 9: 256 of 257, SCADA 9/9 closed, one open item = utility coordination for first energization (50%, overdue). Energization targeted Nov 19-20. Commissioning tab missing for the third run - SET tests HELD at 74 of 74. (5) Man-hours 250,421 on the week-45 weekly (Nov 6), zero LTI, zero recordables; no EHS board, LTI-day counter held. (6) New LV DC tracker (Nov 10) for INV-07/08/10: INV-10 18/18 boxes and 11,029 of 11,514 ft home run; no entries for INV-07/08 - NOT added to the ledger, flagged as a three-way divergence with the weekly and the cable ledger. (7) MV control not re-cut since Oct 27. (8) Risk register re-ranked to 13.
+// CACHE BUSTER 20261207a - PIS accepted by the Owner (certificate dated Dec 3); TVANT Nov 23 cut; risks re-ranked for the Dec 7 Owner call
 // + Sep 8 control cuts (workbook re-cut, MV termination control, SE tracker, EHS headcount); Juan de la Chica's Sep 8 end-of-project plan added as planTracker (Jose, Sep 8)
 // Note: assetVersion, assetBase, asset(), and assetFallback() are defined in index.html\u2019s inline script
 // Duplicate declarations have been removed to fix SyntaxError: Identifier 'assetVersion' has already been declared
 window.MURCH_DATA = {
  "pvFieldTests": {
-    "asOf": "TVANT commissioning portal (GEO), cut Thu Nov 12, 2026 (published 11:03 UTC)",
+    "asOf": "TVANT commissioning portal (GEO), cut Mon Nov 23, 2026 (published 10:01 UTC) — not re-cut since",
     "source": "https://tvantuasworks.github.io/Murch-GEO-Dashboard/ — TVANT / GreenSol client portal. The earlier portal address stopped at its Oct 30 cut.",
     "basis": "The portal counts DOCUMENTARY COVERAGE, not electrical acceptance; Vdc may include legacy unclassified records. A test reading complete here does not retire a known field failure.",
     "scopeNote": "Vdc 419 LBD (92 / 110 / 110 / 107, matching this ledger’s own take-off). Grounding resistance 23 inverters, grounding continuity 23 blocks. IV sampling 479 string samples since the Nov 12 re-base (152 / 110 / 110 / 107; was 492 with 11A at 165). VLF, OTDR and precommissioning by circuit (4). SCADA: inverter fibre loop 23, control boxes by circuit (4), MCU 13, weather stations 3.",
@@ -14,9 +14,9 @@ window.MURCH_DATA = {
       {
         "t": "Polarity & continuity (Vdc)",
         "scope": 419,
-        "done": 400,
-        "open": 19,
-        "pct": 95.47,
+        "done": 406,
+        "open": 13,
+        "pct": 96.9,
         "unit": "LBD"
       },
       {
@@ -125,9 +125,9 @@ window.MURCH_DATA = {
       {
         "c": "12B",
         "scope": 107,
-        "done": 89,
-        "open": 18,
-        "pct": 83.18
+        "done": 95,
+        "open": 12,
+        "pct": 88.79
       }
     ],
     "byZone": [
@@ -164,7 +164,7 @@ window.MURCH_DATA = {
       {
         "z": "D",
         "scope": 18,
-        "done": 0
+        "done": 6
       }
     ],
     "circuitMatrix": [
@@ -203,7 +203,7 @@ window.MURCH_DATA = {
       },
       {
         "c": "12B",
-        "vdc": "89/107",
+        "vdc": "95/107",
         "iv": "0/107 samples",
         "ground": "3/6",
         "cont": "1/6",
@@ -213,12 +213,12 @@ window.MURCH_DATA = {
         "scada": "6/6"
       }
     ],
-    "trend": "<strong>Nov 12 cut: IV 256 → 316 of 479; OTDR 3 → 4 of 4; grounding resistance 18 → 20 of 23.</strong> Vdc holds 400 of 419 (zone D 0 of 18); grounding continuity 18 of 23; precommissioning 20 of 23; MCU 12 of 13. PRIOR: Vdc Oct 20 277 → Oct 26 341 → Oct 30 381 → Nov 4 400; VLF 4 of 4 since Nov 4.",
+    "trend": "<strong>Nov 23 cut: Vdc 400 → 406 of 419 (zone D 0 → 6 of 18, all on 12B).</strong> IV holds 316 of 479; grounding 20/23, continuity 18/23, precommissioning 20/23, MCU 12/13 unchanged. PRIOR — <strong>Nov 12 cut: IV 256 → 316 of 479; OTDR 3 → 4 of 4; grounding resistance 18 → 20 of 23.</strong> Vdc holds 400 of 419 (zone D 0 of 18); grounding continuity 18 of 23; precommissioning 20 of 23; MCU 12 of 13. PRIOR: Vdc Oct 20 277 → Oct 26 341 → Oct 30 381 → Nov 4 400; VLF 4 of 4 since Nov 4.",
     "ivNote": "<strong>IV sampling 316 of 479 string samples (Nov 12), up from 256 on Nov 11 — all 316 measurements VALIDATED, none pending.</strong> TVANT re-based 11A from 165 to 152 samples and it now reads 149 of 152, which answers the Nov 4 question (11A had dropped to 103/165). By circuit: 11A 149/152, 11B 110/110, 12A 57/110, 12B 0/107.",
     "vlfNote": "<strong>VLF reads 100% on all four circuits (Nov 4).</strong> 12A, which read 0% on Oct 30, has closed, and 11B has moved from 60% to 100%.",
     "concentration": "12B carries 18 of the 19 open Vdc records (all zone D, 0 of 18), 3 of the 3 open grounding-resistance records, 5 of the 5 open continuity records and 3 of the 3 open precommissioning inspections. OTDR is now closed on all four circuits. 11A and 11B are closed on everything except IV (11A three samples short).",
     "otdrCaveat": "<strong>OTDR reads 4 of 4 complete (Nov 12) — documentary coverage, not acceptance.</strong> The October 11A fibre result that returned unacceptable values is taken as closed by the 11A MC grant; no re-test record has been seen.",
-    "headline": "IV 316 of 479, all validated; OTDR 4 of 4; grounding 20 of 23 — what is open is 12B"
+    "headline": "Vdc 406 of 419, IV 316 of 479 (Nov 23 cut); OTDR and VLF 4 of 4 — what is open is 12B"
   },
  "selfPerform": {
   "asOf": "Executed through Oct 12, 2026 — the GreenSol crew log, re-read from SharePoint on Oct 21",
@@ -274,9 +274,9 @@ window.MURCH_DATA = {
   "headline": "1,728.5 person-days and 18,604 hours of GreenSol self-perform logged across 123 days on site — the log now runs to Oct 12, nine days short of today."
  },
  control: {
-    "asOfShort": "Nov 18 — punch 62/145 closed (EPC) · backfeed Nov 19 · 12A+12B final Nov 19 · load test Nov 24",
-    "asOf": "<strong>Nov 18 sweep (punch list re-saved Nov 18, TVANT Nov 12 — not re-cut) — NO DAILY PRODUCTION REPORT SINCE OCT 29, so every production quantity holds: cable 257,764 lf (95.56%), project 98.84%.</strong> <strong>Punch list: 145 items — 62 closed by the EPC, 22 submitted or under review, 61 open; the Owner column still reads 3 closed.</strong> <strong>Energization: SET backfeed Thu Nov 19; the 40 A protection load test is set for Tue Nov 24 and can only be reached by exporting to the grid — hot commissioning of up to 8 inverters planned Nov 22–23.</strong> Tracker tracking mode has no commissioning date and the Owner asked again Nov 17. Tests (TVANT Nov 12, unchanged): IV 316 of 479, OTDR 4/4, grounding 20/23, precommissioning 20/23. LV DC tracker re-cut Nov 17 carries the same figures as Nov 16 — still flagged, not re-based.",
-    "asOfISO": "2026-11-09",
+    "asOfShort": "Dec 7 — PIS accepted Dec 3 · all inverters energized · Owner call today",
+    "asOf": "<strong>Dec 7 — the Owner accepted PIS (certificate dated Dec 3, 2026).</strong> All inverters energized Nov 24 (the last held for heaters in its DC cabinets); the last two brought into communication Dec 1. TVANT Nov 23 cut: Vdc 406 of 419, IV 316 of 479, grounding 20/23, precommissioning 20/23. NO DAILY PRODUCTION REPORT SINCE OCT 29 — cable 257,764 lf (95.56%) and project figures held. Open with the Owner: anemometer (PJM closes the substation Dec 8 without it), steel inverter platforms vs earth pads, SWPPP closure, capacity / availability test procedure, as-builts. Punch list held at the Nov 18 register",
+    "asOfISO": "2026-12-07",
     "piles": {
       "installed": 31352,
       "total": 31352,
@@ -3491,21 +3491,21 @@ window.MURCH_DATA = {
  {
   "name": "Provisional Interconnection",
   "target": "Oct 16, 2026 (contract PIS)",
-  "forecast": "Energization targeted Nov 19–20",
-  "status": "At Risk",
-  "note": "<strong>Nov 9: energization targeted Nov 19–20 (coordination meeting Nov 3; substation tracker Nov 9).</strong> <strong>Oct 5 update: Ready to Energize Oct 30 (+4 vs the Sep 28 update), substation energization Oct 31 – Nov 3, utility review / clearance Nov 4 – 17, initial synchronization Nov 18 = placed in service for all four circuits (33 d past the contract Oct 16).</strong> <strong>Schedule revision Oct 1: Ready to Energize Oct 15 → Oct 26 (+11 calendar days: 7 for the Owner’s 5-BD review of the substation MC, 4 for the SET MC moving to Oct 5). The utility review / clearance (about 10 BD) now sits AFTER energization and before export, which delays PIS by about 5 days.</strong> <strong>Planner’s internal forecast (Sep 14): Ready to Energize Oct 19 (+5 d); last-circuit PIS Nov 18 (+13 d).</strong> <strong>On the Sep 8 plan the plant-level gate is “Ready to Energize” on Oct 14: substation MC tests Sep 11-26, SCADA integration Sep 19-26, utility 69 kV integration Sep 21-28, AEP review Sep 28-Oct 2, then a single 10-day energization review Oct 3-14 driven by the tax-equity window.</strong> SET stands at 61.4% (civil 97.6 / structural 67.3 / electrical 39.1), 12.8 points behind its advanced plan, and the equipment-installation window closes Sep 18. MV terminations 45 of 264 with every junction box at zero; cable pull-in 7 of 46; plowing 38 of 46 unchanged for 25 working days. PIS per circuit: 11A Oct 22, 11B Oct 27, 12A Oct 31, 12B Nov 5."
+  "forecast": "ACHIEVED — Owner accepted PIS, certificate dated Dec 3, 2026",
+  "status": "Complete",
+  "note": "<strong>Dec 7: the Owner accepted PIS — Owner Acceptance of PIS Certificate dated Dec 3, 2026, signed copy received Dec 7. All inverters were energized Nov 24; the last two were brought into communication Dec 1.</strong> PRIOR — <strong>Nov 9: energization targeted Nov 19–20 (coordination meeting Nov 3; substation tracker Nov 9).</strong> <strong>Oct 5 update: Ready to Energize Oct 30 (+4 vs the Sep 28 update), substation energization Oct 31 – Nov 3, utility review / clearance Nov 4 – 17, initial synchronization Nov 18 = placed in service for all four circuits (33 d past the contract Oct 16).</strong> <strong>Schedule revision Oct 1: Ready to Energize Oct 15 → Oct 26 (+11 calendar days: 7 for the Owner’s 5-BD review of the substation MC, 4 for the SET MC moving to Oct 5). The utility review / clearance (about 10 BD) now sits AFTER energization and before export, which delays PIS by about 5 days.</strong> <strong>Planner’s internal forecast (Sep 14): Ready to Energize Oct 19 (+5 d); last-circuit PIS Nov 18 (+13 d).</strong> <strong>On the Sep 8 plan the plant-level gate is “Ready to Energize” on Oct 14: substation MC tests Sep 11-26, SCADA integration Sep 19-26, utility 69 kV integration Sep 21-28, AEP review Sep 28-Oct 2, then a single 10-day energization review Oct 3-14 driven by the tax-equity window.</strong> SET stands at 61.4% (civil 97.6 / structural 67.3 / electrical 39.1), 12.8 points behind its advanced plan, and the equipment-installation window closes Sep 18. MV terminations 45 of 264 with every junction box at zero; cable pull-in 7 of 46; plowing 38 of 46 unchanged for 25 working days. PIS per circuit: 11A Oct 22, 11B Oct 27, 12A Oct 31, 12B Nov 5."
  },
  {
   "name": "Commercial Operation Date",
   "target": "Nov 9, 2026 (contract)",
-  "forecast": "Dec 5, 2026 (last circuit)",
+  "forecast": "Date to be re-issued — needs 100% output, as-builts and the capacity / availability tests",
   "status": "At Risk",
   "note": "<strong>Oct 5 update: COD 11A Dec 2, 11B Dec 3, 12A Dec 4, 12B Dec 5 — 26 d past the contract Nov 9.</strong> <strong>Schedule revision Oct 1: capacity and availability tests shortened and a 7/7 calendar applied after energization to hold SC Nov 30; the planner does not expect the tests to complete in November for lack of irradiance.</strong> <strong>Planner’s internal forecast (Sep 14): COD Dec 10 (+13 d vs plan, +31 d vs contract).</strong> <strong>Sep 8 plan by circuit: 11A Nov 12 · 11B Nov 18 · 12A Nov 23 · 12B Nov 27.</strong> <strong>RE-RATED Aug 9 from Watch.</strong> Inherits the MC and PIS exposure above and has no independent margin beyond the four days between forecast and contract date. Recovers on exactly the same three conditions: cable crewing, Zone F conversion, and the substation electrical scope."
  },
  {
   "name": "Substantial Completion",
   "target": "Nov 30, 2026 (contract)",
-  "forecast": "Dec 9, 2026 (last circuit) — 9 d past contract",
+  "forecast": "Date to be re-issued after PIS (last schedule: Dec 9)",
   "status": "At Risk",
   "note": "<strong>Oct 5 update (to go to the Owner with the weekly): SC 11A Dec 7, 11B Dec 8, 12A Dec 8, 12B Dec 9 — overall Dec 9, zero float, 9 calendar days past the contract Nov 30 (Sep 28 update: Dec 5). The Oct 1 revision’s Nov 30 hold is superseded.</strong> <strong>Schedule revision Oct 1 (sent to the Owner): SC held at Nov 30 by a 7/7 calendar from energization and shorter capacity / availability tests; the utility-clearance change costs about 5 days that the revision absorbs.</strong> <strong>Planner’s internal forecast (Sep 14): SC Dec 12 — 12 d past the contract date.</strong> <strong>Sep 8 plan by circuit: 11A Nov 14 · 11B Nov 20 · 12A Nov 25 · 12B Nov 30.</strong> Held at Watch. Post-COD scope is punch and close-out, the one part of the programme still carrying contingency. The exposure is seasonal - outdoor scopes must close before the weather stop, and every week the upstream dates slip consumes that contingency directly."
  }
@@ -4513,7 +4513,7 @@ window.MURCH_DATA = {
   },
  // ---- COMMISSIONING (added Oct 3, 2026 at Jose's request) — substation test window, PV field commissioning plan, resources, milestones.
  commissioning: {
-    "asOf": "Nov 9 — MC 11A + 11B granted · Vdc 400/419 · VLF 4/4 · energization ~Nov 19",
+    "asOf": "Dec 7 — PIS accepted (Dec 3) · all inverters energized · Vdc 406/419 · IV 316/479",
     "set": {
       "tests": 74,
       "passed": 74,
@@ -4956,8 +4956,8 @@ window.MURCH_DATA = {
         {
           "name": "Ready to Energize",
           "plan": "Oct 15",
-          "now": "Nov 19 backfeed",
-          "note": "SET backfeed Thu Nov 19; load test Tue Nov 24"
+          "now": "ENERGIZED",
+          "note": "all inverters energized Nov 24; last two communicating Dec 1"
         },
         {
           "name": "AEP backfeed",
@@ -4986,8 +4986,8 @@ window.MURCH_DATA = {
         {
           "name": "Test Energy to PJM",
           "plan": "Nov 11",
-          "now": "Nov 24 load test",
-          "note": "40 A protection check at 69 kV needs export; up to 8 inverters hot-commissioned Nov 22–23"
+          "now": "PIS ACCEPTED",
+          "note": "Owner certificate dated Dec 3"
         },
         {
           "name": "IV curve campaign",
@@ -4998,8 +4998,8 @@ window.MURCH_DATA = {
         {
           "name": "Substantial Completion",
           "plan": "Nov 30",
-          "now": "Dec 9",
-          "note": "9 d past contract; downstream dates owed"
+          "now": "date owed",
+          "note": "last schedule Dec 9; not re-issued since PIS"
         }
       ]
     },
@@ -5007,18 +5007,39 @@ window.MURCH_DATA = {
   },
  risks: [
     {
-      "headline": "Load test Tue Nov 24: 40 A at 69 kV is only reachable by exporting to the grid — the Owner will not allow export before the test",
-      "title": "Protection load test — Nov 18, 2026.",
-      "note": "<strong>The substation protection check needs 40 A at 69 kV; as a consumer the plant draws no more than about 3 A, so the only way to reach it is to export.</strong> The Owner does not want injection to the grid before the test — the commissioning lead has told them this is impossible. Plan: hot-commission as many inverters as possible on Sun–Mon Nov 22–23, up to 8 (the earlier plan had 3). The chief engineer’s PVsyst check for November with the trackers parked: 2 inverters are enough on a clear afternoon, 4 at minimum and a full circuit (5–6 stations) to be safe under cloud; the site will run with at least 3, afternoon test preferred (rows face west). <strong>If the Owner keeps refusing export, the test date cannot hold.</strong> Settle it in writing with the Owner and the utility before Nov 22.",
+      "headline": "CONTROLLING: GameChange close-out dispute (pending payment) — not attending tracker-commissioning calls",
+      "title": "COD controlling constraint — Dec 7, 2026.",
+      "note": "<strong>The main restriction to COD is the close-out dispute with the tracker supplier, linked to the pending payment: the supplier is not attending the tracker-commissioning calls.</strong> Trackers are not in tracking mode; the node-controller scan needs the supplier to enable its app, and the fibre converters for MCU 13 are supplier scope. COD needs 100% output and as-builts: all inverters are energized and communicating; the 20 two-string harnesses in Area D remain; substation as-built package sent for review Dec 3, PV as-builts undated. The Owner has also been asked by the supplier to pay it directly — commercial position held by management.",
       "level": "critical",
-      "owner": "Commissioning + SET"
+      "owner": "Management + Commissioning"
     },
     {
-      "headline": "SET backfeed Thu Nov 19 — utility coordination still the one open item; ICCP/PJM test pending",
-      "title": "First energization, Nov 18, 2026 — the path is no longer construction.",
-      "note": "<strong>The substation tracker (Nov 16) reads 256 of 257; the one open item is utility coordination for first energization (50%, overdue since Oct 22). The SET backfeed deadline is Thu Nov 19.</strong> Nov 12: the Owner asked us to escalate the SCADA integrator to run the ICCP points / PJM onboarding test on Nov 13; site reports the integrator works Spanish hours and treats Fridays as non-working one week before energization. Confirm the test was run and get written cover for extended hours through Nov 20.",
+      "headline": "Anemometer: PJM closes the substation Dec 8 without it — provisional unit sourced, contract units 3 weeks out",
+      "title": "Wind measurement for PJM — Dec 7, 2026.",
+      "note": "The Owner calls this the top item. A provisional unit was sourced to meet the PJM requirement while the SCADA supplier procures the contractual units (3-week lead time, inside the SCADA supply scope). <strong>Confirm the provisional unit is installed and reporting before Dec 8.</strong>",
       "level": "critical",
-      "owner": "SET + Commissioning"
+      "owner": "Commissioning + SCADA"
+    },
+    {
+      "headline": "Inverter platforms: Owner wants the steel platforms — earth pads seen as provisional and not compacted",
+      "title": "Inverter access — Dec 7, 2026.",
+      "note": "The Owner (Dec 2): install the steel platforms; the earth pads built are viewed as provisional and were not compacted. Keeping them needs a design submitted for Owner approval. Engineering proposals expected this week; no design issued yet. Commit a date for the design package plus compaction testing on the pads already built.",
+      "level": "critical",
+      "owner": "Engineering + Site"
+    },
+    {
+      "headline": "Capacity and availability test procedure owed to the Owner — being written from the contract",
+      "title": "Test procedure — Dec 7, 2026.",
+      "note": "The Owner asked Nov 30 for the capacity and availability procedure. It is being drafted from the contract with engineering input; no record yet that it was sent. Proposal: availability test runs now, capacity test when irradiance meets the contract minimum.",
+      "level": "high",
+      "owner": "Commissioning"
+    },
+    {
+      "headline": "SWPPP: Owner wants it closed — the Notice of Termination needs stabilization, realistic in spring",
+      "title": "SWPPP close-out — Dec 7, 2026.",
+      "note": "Weekly consultant inspections continue (last Dec 1): track-out on 50th Ave, silt fence down in A and C (areas stabilized, fence can be removed), minor gully in Area B reaching the access road, substation driveway to stabilize. Owner wants a joint walk with its environmental consultant and the civil subcontractor so the list is closed in one pass.",
+      "level": "watch",
+      "owner": "Civil + Environmental"
     },
     {
       "headline": "12B is the last circuit open — stations 8 and 10 pending, and no dated production filed since Oct 29",
@@ -5035,13 +5056,6 @@ window.MURCH_DATA = {
       "owner": "Construction Manager | QA/QC | Environmental | Engineering"
     },
     {
-      "headline": "12A + 12B final electrical inspection (LTE26-047) Thu Nov 19 — township inspector on site",
-      "title": "Township electrical permits LTE26-046 and LTE26-047, Nov 18, 2026.",
-      "note": "<strong>Nov 18 (Director of Construction): the Michigan Code Inspections inspector comes Thu Nov 19 for the 12A + 12B final under LTE26-047.</strong> Have inverters, distribution boxes, labels and grounding on 12A and 12B open and walkable, and the punch items the inspector will look at closed with photos. <strong>LTE26-046 (11A + 11B): final electrical inspection approved Wed Nov 11</strong> — township approval tag (electrical, final); the inspector reviewed inverters and distribution boxes; official notification to follow. <strong>LTE26-047 (12A + 12B, second electrical contractor) was sent to the Owner Nov 6; its final inspection is not yet booked</strong>. The substation goes by third-party PE certification; the engineer’s minor items remain open. <strong>Nov 13: punch item 144 is marked closed in the EPC column as \"permit signed off by the AHJ\" — true for 11A + 11B only; correct it before the register goes to the Owner.</strong>",
-      "level": "high",
-      "owner": "Construction + Permits"
-    },
-    {
       "headline": "Trackers are not in tracking mode — supplier commissioning has no date; the Owner asked again at the POD Nov 17",
       "title": "Tracker commissioning — Nov 18, 2026.",
       "note": "The rows sit fixed. The tracker supplier has not given a commissioning date; the site’s holding answer (supplier saturated) no longer holds, and in September the supplier’s field team had been held back over an unpaid invoice. It also caps output for the Nov 24 load test. <strong>A date is needed this week.</strong>",
@@ -5054,13 +5068,6 @@ window.MURCH_DATA = {
       "note": "Owner query MQ-20260818-0955 is still open on our side: trench and conduit from the substation fence to the road crossing, then one week for the provider to pull the fibre.",
       "level": "high",
       "owner": "SET + Construction"
-    },
-    {
-      "headline": "Inverter access: backfill around 23 inverters decided, no start date — the Owner has asked twice",
-      "title": "Inverter access, Nov 9, 2026 — a mechanical-completion exposure.",
-      "note": "<strong>The steel-platform option was never approved or ordered and its lead time rules it out.</strong> The decision is to backfill and raise the grade around all 23 inverters. An offer is in hand; the award and a start date are not. Earthworks capacity is tightening with winter.",
-      "level": "high",
-      "owner": "Construction + Procurement"
     },
     {
       "headline": "Liens: Dig IT release recorded and sent Nov 11; All State Crane release still awaited",
