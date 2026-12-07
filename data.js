@@ -1,6 +1,6 @@
 'use strict';
 // Murch dashboard data - update THIS file for daily changes
-// CACHE BUSTER 20261207a - PIS accepted by the Owner (certificate dated Dec 3); TVANT Nov 23 cut; risks re-ranked for the Dec 7 Owner call
+// CACHE BUSTER 20261207b - MC granted on all four circuits (12A + 12B confirmed Dec 7); PIS accepted Dec 3; COD / SC keep the original forecast dates
 // + Sep 8 control cuts (workbook re-cut, MV termination control, SE tracker, EHS headcount); Juan de la Chica's Sep 8 end-of-project plan added as planTracker (Jose, Sep 8)
 // Note: assetVersion, assetBase, asset(), and assetFallback() are defined in index.html\u2019s inline script
 // Duplicate declarations have been removed to fix SyntaxError: Identifier 'assetVersion' has already been declared
@@ -274,8 +274,8 @@ window.MURCH_DATA = {
   "headline": "1,728.5 person-days and 18,604 hours of GreenSol self-perform logged across 123 days on site — the log now runs to Oct 12, nine days short of today."
  },
  control: {
-    "asOfShort": "Dec 7 — PIS accepted Dec 3 · all inverters energized · Owner call today",
-    "asOf": "<strong>Dec 7 — the Owner accepted PIS (certificate dated Dec 3, 2026).</strong> All inverters energized Nov 24 (the last held for heaters in its DC cabinets); the last two brought into communication Dec 1. TVANT Nov 23 cut: Vdc 406 of 419, IV 316 of 479, grounding 20/23, precommissioning 20/23. NO DAILY PRODUCTION REPORT SINCE OCT 29 — cable 257,764 lf (95.56%) and project figures held. Open with the Owner: anemometer (PJM closes the substation Dec 8 without it), steel inverter platforms vs earth pads, SWPPP closure, capacity / availability test procedure, as-builts. Punch list held at the Nov 18 register",
+    "asOfShort": "Dec 7 — MC all 4 circuits · PIS accepted Dec 3 · all inverters energized",
+    "asOf": "<strong>Dec 7 — MC granted on all four circuits; the Owner accepted PIS (certificate dated Dec 3, 2026).</strong> All inverters energized Nov 24 (the last held for heaters in its DC cabinets); the last two brought into communication Dec 1. TVANT Nov 23 cut: Vdc 406 of 419, IV 316 of 479, grounding 20/23, precommissioning 20/23. NO DAILY PRODUCTION REPORT SINCE OCT 29 — cable 257,764 lf (95.56%) and project figures held. Open with the Owner: anemometer (PJM closes the substation Dec 8 without it), steel inverter platforms vs earth pads, SWPPP closure, capacity / availability test procedure, as-builts. Punch list held at the Nov 18 register",
     "asOfISO": "2026-12-07",
     "piles": {
       "installed": 31352,
@@ -589,7 +589,7 @@ window.MURCH_DATA = {
     },
     "mc": {
       "target": "Sep 25",
-      "forecast": "11A + 11B MC GRANTED · 12A submitted Nov 3 · 12B this week · plant-wide request next week · energization ~Nov 19–20",
+      "forecast": "MC GRANTED on all four circuits (11A, 11B, 12A, 12B) · SET Oct 20 · PIS accepted Dec 3",
       "name": "Mechanical Completion"
     },
     "safetyHours": {
@@ -3484,9 +3484,9 @@ window.MURCH_DATA = {
  {
   "name": "Mechanical Completion",
   "target": "Sep 25, 2026 (contract)",
-  "forecast": "Circuits 11A and 11B achieved · 12A submitted Nov 3 · 12B to follow · SET achieved Oct 20",
-  "status": "At Risk",
-  "note": "<strong>Nov 9: mechanical completion granted for circuits 11A and 11B; the 12A package was submitted Nov 3; 12B will be submitted on completion, with the plant-wide request to follow.</strong> <strong>Weekly schedule update (data date Oct 5, issued Oct 6 for the Owner weekly): MC achieved 11A Oct 10, 11B Oct 13, 12A Oct 22, 12B Oct 28; with the Owner’s review, MC 11A Oct 16, 11B Oct 20, 12A Oct 29, 12B Nov 4; substation MC achieved Oct 9 → MC Oct 16. Drivers: commissioning sub on site Oct 8 (its grounding tests fix 11A Oct 10, 11B Oct 13); string tests 1 inverter in 3 days on 1 of 3 testers; INV-12 chain (bores Oct 6 → homerun Oct 7 → megger Oct 8 → connection Oct 9); SCADA box wiring stopped, fibre fusions from Oct 8; rain Sep 30 – Oct 2.</strong> <strong>Oct 5: SET 93.3% EV on the daily report; junction-box bases 23 of 23; Line 3 16,114 lf open, Line 4 54,692.</strong> <strong>Schedule revision Oct 1: substation MC moves Oct 1 → Oct 5 (gravel second layer and grounding tests to close); circuit MC dates 11A Oct 2 (passed — series connection and junction-box terminations still open), 11B Oct 10, 12A Oct 17, 12B Oct 24 unchanged; a cold-commissioning (inverter pre-energization check) milestone is added after MC.</strong> <strong>Planner’s internal forecast (Sep 14 data date): overall MC Oct 28 (+4 d; 12A Oct 28, +11 d).</strong> <strong>Contract MC Sep 25 is not achievable on any front; the reference from Sep 8 is the Sr. Controller’s plan — 11A Oct 2, 11B Oct 10, 12A Oct 17, 12B Oct 24 — tracked activity by activity in the plan-fulfilment section.</strong> Trackers 93.0% (Zone G ruling needed — 41 completions Sep 9 absorbed into the held figure), modules 89.1% (ledger correction pending a ruling), piles 97.7%, SET 61.4%. <strong>The plan’s first hard dates have already slipped: 11A homerun and trunk supports (Sep 8) are open with INV-1 unfinished and INV-2/3 not started; 12A trackers complete installation (Sep 8) is open on G5/G7; the 11B easement MV pull (Sep 4-8) has not happened.</strong> Cable stands at 27.9% against 27,781 lf/day to the Sep 18 LV gate (no footage filed Sep 9); harness 1,156 after a 297-line day; MV terminations 45 of 264, frozen since Sep 3 (six production days)."
+  "forecast": "ACHIEVED — all four circuits granted (12A + 12B confirmed Dec 7) · SET Oct 20",
+  "status": "Complete",
+  "note": "<strong>Dec 7: MC granted on all four circuits — 12A and 12B confirmed.</strong> PRIOR — <strong>Nov 9: mechanical completion granted for circuits 11A and 11B; the 12A package was submitted Nov 3; 12B will be submitted on completion, with the plant-wide request to follow.</strong> <strong>Weekly schedule update (data date Oct 5, issued Oct 6 for the Owner weekly): MC achieved 11A Oct 10, 11B Oct 13, 12A Oct 22, 12B Oct 28; with the Owner’s review, MC 11A Oct 16, 11B Oct 20, 12A Oct 29, 12B Nov 4; substation MC achieved Oct 9 → MC Oct 16. Drivers: commissioning sub on site Oct 8 (its grounding tests fix 11A Oct 10, 11B Oct 13); string tests 1 inverter in 3 days on 1 of 3 testers; INV-12 chain (bores Oct 6 → homerun Oct 7 → megger Oct 8 → connection Oct 9); SCADA box wiring stopped, fibre fusions from Oct 8; rain Sep 30 – Oct 2.</strong> <strong>Oct 5: SET 93.3% EV on the daily report; junction-box bases 23 of 23; Line 3 16,114 lf open, Line 4 54,692.</strong> <strong>Schedule revision Oct 1: substation MC moves Oct 1 → Oct 5 (gravel second layer and grounding tests to close); circuit MC dates 11A Oct 2 (passed — series connection and junction-box terminations still open), 11B Oct 10, 12A Oct 17, 12B Oct 24 unchanged; a cold-commissioning (inverter pre-energization check) milestone is added after MC.</strong> <strong>Planner’s internal forecast (Sep 14 data date): overall MC Oct 28 (+4 d; 12A Oct 28, +11 d).</strong> <strong>Contract MC Sep 25 is not achievable on any front; the reference from Sep 8 is the Sr. Controller’s plan — 11A Oct 2, 11B Oct 10, 12A Oct 17, 12B Oct 24 — tracked activity by activity in the plan-fulfilment section.</strong> Trackers 93.0% (Zone G ruling needed — 41 completions Sep 9 absorbed into the held figure), modules 89.1% (ledger correction pending a ruling), piles 97.7%, SET 61.4%. <strong>The plan’s first hard dates have already slipped: 11A homerun and trunk supports (Sep 8) are open with INV-1 unfinished and INV-2/3 not started; 12A trackers complete installation (Sep 8) is open on G5/G7; the 11B easement MV pull (Sep 4-8) has not happened.</strong> Cable stands at 27.9% against 27,781 lf/day to the Sep 18 LV gate (no footage filed Sep 9); harness 1,156 after a 297-line day; MV terminations 45 of 264, frozen since Sep 3 (six production days)."
  },
  {
   "name": "Provisional Interconnection",
@@ -3498,14 +3498,14 @@ window.MURCH_DATA = {
  {
   "name": "Commercial Operation Date",
   "target": "Nov 9, 2026 (contract)",
-  "forecast": "Date to be re-issued — needs 100% output, as-builts and the capacity / availability tests",
+  "forecast": "Dec 5, 2026 (last circuit)",
   "status": "At Risk",
   "note": "<strong>Oct 5 update: COD 11A Dec 2, 11B Dec 3, 12A Dec 4, 12B Dec 5 — 26 d past the contract Nov 9.</strong> <strong>Schedule revision Oct 1: capacity and availability tests shortened and a 7/7 calendar applied after energization to hold SC Nov 30; the planner does not expect the tests to complete in November for lack of irradiance.</strong> <strong>Planner’s internal forecast (Sep 14): COD Dec 10 (+13 d vs plan, +31 d vs contract).</strong> <strong>Sep 8 plan by circuit: 11A Nov 12 · 11B Nov 18 · 12A Nov 23 · 12B Nov 27.</strong> <strong>RE-RATED Aug 9 from Watch.</strong> Inherits the MC and PIS exposure above and has no independent margin beyond the four days between forecast and contract date. Recovers on exactly the same three conditions: cable crewing, Zone F conversion, and the substation electrical scope."
  },
  {
   "name": "Substantial Completion",
   "target": "Nov 30, 2026 (contract)",
-  "forecast": "Date to be re-issued after PIS (last schedule: Dec 9)",
+  "forecast": "Dec 9, 2026 (last circuit) — 9 d past contract",
   "status": "At Risk",
   "note": "<strong>Oct 5 update (to go to the Owner with the weekly): SC 11A Dec 7, 11B Dec 8, 12A Dec 8, 12B Dec 9 — overall Dec 9, zero float, 9 calendar days past the contract Nov 30 (Sep 28 update: Dec 5). The Oct 1 revision’s Nov 30 hold is superseded.</strong> <strong>Schedule revision Oct 1 (sent to the Owner): SC held at Nov 30 by a 7/7 calendar from energization and shorter capacity / availability tests; the utility-clearance change costs about 5 days that the revision absorbs.</strong> <strong>Planner’s internal forecast (Sep 14): SC Dec 12 — 12 d past the contract date.</strong> <strong>Sep 8 plan by circuit: 11A Nov 14 · 11B Nov 20 · 12A Nov 25 · 12B Nov 30.</strong> Held at Watch. Post-COD scope is punch and close-out, the one part of the programme still carrying contingency. The exposure is seasonal - outdoor scopes must close before the weather stop, and every week the upstream dates slip consumes that contingency directly."
  }
@@ -4915,23 +4915,23 @@ window.MURCH_DATA = {
         },
         {
           "circuit": "12A",
-          "mc": "MC package submitted Nov 3",
+          "mc": "MC GRANTED",
           "series": "96 · plug-and-play PS-16/17/18/19 complete",
           "lv": "COMPLETE — 76,120 lf, harness 1,258 (re-based Oct 15 on the PM + CM position)",
           "mvUnits": "13 / 13 · pull-in 13/13",
           "jbTerm": "45 / 45 · MV COMPLETE 75/75",
           "scada": "boxes 6/6 · fibre loop 6/6",
-          "status": "At Risk"
+          "status": "Complete"
         },
         {
           "circuit": "12B",
-          "mc": "MC package pending · INV-07/08/10 open",
+          "mc": "MC GRANTED",
           "series": 14,
           "lv": "43,343 / 66,395 lf · 23,052 open · +7,098 lf on Oct 27",
           "mvUnits": "6 / 11 · pull-in 11/11 · trenches 13/52",
           "jbTerm": "33 / 33 · MV COMPLETE 63/63",
           "scada": "boxes 6/6 · fibre loop 6/6",
-          "status": "Critical"
+          "status": "At Risk"
         }
       ],
       "milestones": [
@@ -4948,10 +4948,10 @@ window.MURCH_DATA = {
           "note": "reports to the Owner still owed for MC"
         },
         {
-          "name": "Circuit MC 11A / 11B",
-          "plan": "Oct 2 / Oct 10",
+          "name": "Circuit MC (all four)",
+          "plan": "Oct 2 – Oct 24",
           "now": "GRANTED",
-          "note": "12A submitted Nov 3; 12B this week"
+          "note": "11A + 11B Nov 6; 12A + 12B confirmed Dec 7"
         },
         {
           "name": "Ready to Energize",
@@ -4998,8 +4998,8 @@ window.MURCH_DATA = {
         {
           "name": "Substantial Completion",
           "plan": "Nov 30",
-          "now": "date owed",
-          "note": "last schedule Dec 9; not re-issued since PIS"
+          "now": "Dec 9",
+          "note": "9 d past contract"
         }
       ]
     },
@@ -5040,13 +5040,6 @@ window.MURCH_DATA = {
       "note": "Weekly consultant inspections continue (last Dec 1): track-out on 50th Ave, silt fence down in A and C (areas stabilized, fence can be removed), minor gully in Area B reaching the access road, substation driveway to stabilize. Owner wants a joint walk with its environmental consultant and the civil subcontractor so the list is closed in one pass.",
       "level": "watch",
       "owner": "Civil + Environmental"
-    },
-    {
-      "headline": "12B is the last circuit open — stations 8 and 10 pending, and no dated production filed since Oct 29",
-      "title": "12B close-out, Nov 9, 2026 — eleven days without a measured quantity.",
-      "note": "<strong>No daily report has been filed since Oct 29, so cable holds at 257,764 lf with 11,984 lf open on the ledger.</strong> The Nov 6 weekly carries stations 15, 16, 17 and 7 complete and 8 and 10 pending. The new LV DC tracker (Nov 10) shows INV-10 with 18 of 18 boxes set and 11,029 of 11,514 ft of home run pulled, but 366 ft of trunk and no terminations — and NO entries at all for INV-07 or INV-08. The MV control has not been re-cut since Oct 27: 12B trenches 13 of 52, units 6 of 11. <strong>Three instruments disagree on what is left; a count is needed before the 12B package is promised for this week.</strong> <strong>Nov 16: the LV DC tracker re-cut reads route cable 283,182 of 283,727 ft (99.8%), inverter-side lugs 838 of 838, LBD-side lugs 1,590 of 1,674, strings 5,745 of 6,594, IR/QC 366 of 419 — INV-07/08/10 open (0 of 53 LBD at 100%). It has no daily log and a different scope basis from our 269,748 lf ledger; flagged for a ruling, not re-based.</strong>",
-      "level": "critical",
-      "owner": "Construction"
     },
     {
       "headline": "Punch list: 62 of 145 closed by the EPC, 22 submitted — Owner still shows 3 closed; 30 environmental items open",
@@ -5096,13 +5089,6 @@ window.MURCH_DATA = {
       "note": "<strong>Nov 18: the Director of Construction reports substantial progress on this, the LV DC tracker scope and the 12B LV terminations; held until the project team confirms in writing.</strong> <strong>Nov 10: the new LV DC tracker states that every trunk length on INV-07, INV-08 and INV-10 is an ESTIMATE (83.5 / 91.8 ft per box), and that 20 of 29 boxes on INV-01 to INV-03 were laid longer than IFC.</strong> That supports the short-take-off reading. <strong>Tuesday filed 3,096 ft of trunk on 12B, taking the project total to 43,545.9 ft against a 40,313 ft take-off: 3,232.9 ft above the count, from 137 ft on Oct 26.</strong> Held and flagged, not trimmed; the trunk component is capped at 100% in the composite so the overrun earns nothing and the published percentage is unaffected. Two readings fit: the take-off is short on 12B, or home run is being booked as trunk — the same day filed 4,002 ft of home run, and the split between the two is the reporter’s. <strong>This needs a ruling before the circuit closes, because the remaining 11,984 lf is priced and planned off the same take-off.</strong>",
       "level": "high",
       "owner": "Director of Construction"
-    },
-    {
-      "headline": "Milestone dates not restated since Oct 12 — its overall MC date of Nov 10 arrives with two circuits open",
-      "title": "Schedule basis, Nov 9, 2026.",
-      "note": "<strong>The last schedule update (data date Oct 12) carries overall MC Nov 10, PIS Nov 21, COD Dec 8 and SC Dec 12.</strong> 11A and 11B are granted, 12A is under review and 12B is not submitted. PIS on Nov 21 needs energization on Nov 19–20 to hold. A restated schedule is owed.",
-      "level": "high",
-      "owner": "Planning"
     },
     {
       "headline": "Tracker deflection: 257 rows still open — 186 repaired but not approved, 71 not repaired",
