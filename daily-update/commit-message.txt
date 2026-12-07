@@ -1,0 +1,4 @@
+Dec 7c: anemometer resolved Fri Dec 4 — closed in risks, Owner items and hero
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_014kc42QszFJ8iXSpNn5irBs
